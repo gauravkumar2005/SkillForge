@@ -138,7 +138,7 @@ export default function ServicesPage() {
               href="/contact"
               className="border border-white text-white px-6 py-3 rounded-lg font-semibold hover:bg-blue-700 transition"
             >
-              Contact Us
+              
             </Link>
           </div>
         </div>
