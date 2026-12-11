@@ -9,7 +9,7 @@ An interactive online learning platform built with **Next.js** that helps studen
 
 ## 🌐 Live Demo
 
-🔗 **Demo:** https://your-demo-link.vercel.app
+🔗 **Demo:** https://skill-forge-flame-sigma.vercel.app/
 
 ## ✨ Features
 
