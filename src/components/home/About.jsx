@@ -1,8 +1,8 @@
 export default function AboutPage() {
   return (
-    <main className="bg-gray-50 min-h-screen">
+    <main className="bg-white min-h-screen">
       {/* Hero Section */}
-      <section className="bg-blue-600 text-white py-24 px-6">
+      <section className="text-black py-24 px-6">
         <div className="max-w-6xl mx-auto text-center">
           <h1 className="text-5xl font-bold mb-6">
             About SkillForge
