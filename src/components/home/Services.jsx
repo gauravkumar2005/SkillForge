@@ -62,10 +62,10 @@ export default function ServicesPage() {
   return (
     <main className="min-h-screen bg-gray-50">
       {/* Header */}
-      <section className="bg-blue-600 text-white py-16 px-6">
+      <section className="text-black py-16 px-6">
         <div className="max-w-7xl mx-auto">
           <h1 className="text-4xl font-bold">Our Services</h1>
-          <p className="mt-3 text-blue-100 max-w-2xl">
+          <p className="mt-3 max-w-2xl">
             Everything you need to learn a new skill, build real projects and
             move ahead in your career.
           </p>
