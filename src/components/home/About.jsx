@@ -1,6 +1,6 @@
 export default function AboutPage() {
   return (
-    <main className="bg-white min-h-screen">
+    <main className="bg-gray-200 min-h-screen">
       {/* Hero Section */}
       <section className="text-black py-24 px-6">
         <div className="max-w-6xl mx-auto text-center">
