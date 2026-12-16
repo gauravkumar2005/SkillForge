@@ -29,7 +29,7 @@ export default function LoginPage() {
         return;
       }
 
-      window.location.href = "/profile";
+      window.location.href = "/all-courses";
     } catch {
       setError("Could not reach the server. Please try again.");
       setLoading(false);
