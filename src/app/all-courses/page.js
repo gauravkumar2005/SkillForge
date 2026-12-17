@@ -74,8 +74,8 @@ export default function AllCoursesPage() {
       {/* Header */}
       <section className="bg-blue-600 text-white py-16 px-6">
         <div className="max-w-7xl mx-auto">
-          <h1 className="text-4xl font-bold">All Courses</h1>
-          <p className="mt-3 text-blue-100">
+          <h1 className="text-4xl text-center font-bold">All Courses</h1>
+          <p className="mt-3 text-blue-100 text-center">
             Pick a course and start building your skills today.
           </p>
         </div>
