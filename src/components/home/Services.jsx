@@ -64,8 +64,8 @@ export default function ServicesPage() {
       {/* Header */}
       <section className="text-black py-16 px-6">
         <div className="max-w-7xl mx-auto">
-          <h1 className="text-4xl font-bold">Our Services</h1>
-          <p className="mt-3 max-w-2xl">
+          <h1 className="text-4xl text-center font-bold">Our Services</h1>
+          <p className="mt-3 text-centermax-w-2xl">
             Everything you need to learn a new skill, build real projects and
             move ahead in your career.
           </p>
