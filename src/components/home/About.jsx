@@ -2,7 +2,7 @@ export default function AboutPage() {
   return (
     <main className="bg-gray-200 min-h-screen">
       {/* Hero Section */}
-      <section className="text-black py-24 px-6">
+      <section className="text-black py-12 px-6">
         <div className="max-w-6xl mx-auto text-center">
           <h1 className="text-5xl font-bold mb-6">
             About SkillForge
@@ -17,7 +17,7 @@ export default function AboutPage() {
       </section>
 
       {/* Our Story */}
-      <section className="py-20 px-6">
+      <section className="py-6 px-6">
         <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
           <div>
             <h2 className="text-4xl text-black font-bold mb-6">Our Mission</h2>
@@ -40,7 +40,7 @@ export default function AboutPage() {
             hover:shadow-xl
             hover:border-blue-200
           ">
-            <h3 className="text-2xl text-black font-semibold mb-4">
+            <h3 className="text-2xl text-black font-semibold mb-3">
               What We Offer
             </h3>
 
@@ -56,7 +56,7 @@ export default function AboutPage() {
       </section>
 
       {/* Stats Section */}
-      <section className="bg-white py-20 px-6">
+      <section className="bg-white py-12 px-6">
         <div className="max-w-6xl mx-auto">
           <div className="grid md:grid-cols-4 gap-8 text-center">
             <div>
@@ -83,7 +83,7 @@ export default function AboutPage() {
       </section>
 
       {/* Core Values */}
-      <section className="py-20 px-6">
+      <section className="py-12 px-6">
         <div className="max-w-6xl mx-auto">
           <h2 className="text-4xl text-black font-bold text-center mb-12">
             Our Core Values
@@ -147,25 +147,6 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* CTA */}
-      <section className="bg-blue-600 text-white py-20 px-6">
-        <div className="max-w-4xl mx-auto text-center">
-          <h2 className="text-4xl font-bold mb-4">
-            Start Your Learning Journey Today
-          </h2>
-
-          <p className="text-lg mb-8">
-            Explore courses, gain practical skills, and achieve your career goals with SkillForge.
-          </p>
-
-          <a
-            href="/courses"
-            className="bg-white text-blue-600 px-8 py-3 rounded-lg font-semibold hover:bg-gray-100"
-          >
-            Explore Courses
-          </a>
-        </div>
-      </section>
     </main>
   );
 }

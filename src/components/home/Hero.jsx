@@ -15,7 +15,7 @@ export default function Hero() {
 
           <div className="flex justify-center gap-4">
             <Link
-              href="/courses"
+              href="/all-courses"
               className="bg-white text-blue-700 px-6 py-3 rounded-lg font-semibold"
             >
               Explore Courses
