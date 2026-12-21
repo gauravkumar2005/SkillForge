@@ -62,10 +62,10 @@ export default function ServicesPage() {
   return (
     <main className="min-h-screen bg-gray-50">
       {/* Header */}
-      <section className="text-black py-16 px-6">
-        <div className="max-w-7xl mx-auto">
+      <section className="text-black text-center py-12 px-6">
+        <div className="max-w-7xl text-center item-center mx-auto">
           <h1 className="text-4xl text-center font-bold">Our Services</h1>
-          <p className="mt-3 text-center max-w-2xl">
+          <p className="mt-3 text-center item-center max-w-2xl">
             Everything you need to learn a new skill, build real projects and
             move ahead in your career.
           </p>
@@ -73,7 +73,7 @@ export default function ServicesPage() {
       </section>
 
       {/* Services Grid */}
-      <section className="max-w-7xl mx-auto text-black px-6 py-16">
+      <section className="max-w-7xl mx-auto text-black px-6 py-6">
         <h2 className="text-3xl font-bold mb-2">What We Offer</h2>
         <p className="text-gray-600 mb-10">
           Choose the service that fits your learning goals.
@@ -100,7 +100,7 @@ export default function ServicesPage() {
       </section>
 
       {/* How it works */}
-      <section className="bg-white py-16 px-6">
+      <section className="bg-white py-10 px-6">
         <div className="max-w-7xl mx-auto text-black">
           <h2 className="text-3xl font-bold mb-2">How It Works</h2>
           <p className="text-gray-600 mb-10">Four simple steps to get started.</p>
@@ -119,30 +119,6 @@ export default function ServicesPage() {
         </div>
       </section>
 
-      {/* Call to action */}
-      <section className="px-6 py-16">
-        <div className="max-w-4xl mx-auto bg-blue-600 text-white rounded-2xl p-10 text-center">
-          <h2 className="text-3xl font-bold">Ready to start learning?</h2>
-          <p className="mt-3 text-blue-100">
-            Create a free account and enroll in your first course today.
-          </p>
-
-          <div className="mt-8 flex flex-wrap justify-center gap-4">
-            <Link
-              href="/signup"
-              className="bg-white text-blue-600 px-6 py-3 rounded-lg font-semibold hover:bg-blue-50 transition"
-            >
-              Get Started
-            </Link>
-            <Link
-              href="/contact"
-              className="border border-white text-white px-6 py-3 rounded-lg font-semibold hover:bg-blue-700 transition"
-            >
-              Contact Us
-            </Link>
-          </div>
-        </div>
-      </section>
     </main>
   );
 }
