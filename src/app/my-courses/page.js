@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect } from "react";
+import Link from "next/link";
 
 export default function MyCoursesPage() {
   const [enrolled, setEnrolled] = useState([]);
@@ -73,8 +74,8 @@ export default function MyCoursesPage() {
       {/* Header */}
       <section className="bg-blue-600 text-white py-16 px-6">
         <div className="max-w-7xl mx-auto">
-          <h1 className="text-4xl font-bold">My Courses</h1>
-          <p className="mt-3 text-blue-100">
+          <h1 className="text-4xl text-center font-bold">My Courses</h1>
+          <p className="mt-3 text-center text-blue-100">
             Track your progress and continue learning.
           </p>
         </div>
@@ -150,23 +151,30 @@ export default function MyCoursesPage() {
                       ></div>
                     </div>
 
-                    <div className="flex justify-between items-center">
-                      <span className="text-gray-500">
-                        {course.completedLessons} / {course.lessons} Lessons
-                      </span>
+                   <p className="text-gray-500 mb-4">
+  {course.completedLessons} / {course.lessons} Lessons
+</p>
 
-                      <button
-                        onClick={() => callApi("PATCH", course.courseId)}
-                        disabled={done || busyId === course.courseId}
-                        className="bg-blue-600 text-white px-5 py-2 rounded-lg hover:bg-blue-700 disabled:opacity-60 disabled:hover:bg-blue-600"
-                      >
-                        {done
-                          ? "Completed"
-                          : busyId === course.courseId
-                          ? "Saving..."
-                          : "Complete next lesson"}
-                      </button>
-                    </div>
+<div className="flex flex-wrap gap-3">
+  <Link
+    href={`/courses/${course.courseId}`}
+    className="flex-1 text-center bg-blue-600 text-white px-5 py-2 rounded-lg font-medium hover:bg-blue-700 transition"
+  >
+    Open Course
+  </Link>
+
+  <button
+    onClick={() => callApi("PATCH", course.courseId)}
+    disabled={done || busyId === course.courseId}
+    className="flex-1 border border-blue-600 text-blue-600 px-5 py-2 rounded-lg font-medium hover:bg-blue-50 disabled:opacity-60 disabled:hover:bg-transparent transition"
+  >
+    {done
+      ? "Completed"
+      : busyId === course.courseId
+      ? "Saving..."
+      : "Complete next lesson"}
+  </button>
+</div>
                   </div>
                 </div>
               );
