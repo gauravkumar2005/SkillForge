@@ -13,7 +13,7 @@ export default function CourseDetailPage() {
 
   async function loadCourse() {
     try {
-      const res = await fetch(`/api/courses/${courseId}`);
+      const res = await fetch(`/api/my-courses/${courseId}`);
       const json = await res.json();
       if (!res.ok) {
         setError(json.error || "Could not load this course.");
@@ -84,8 +84,8 @@ export default function CourseDetailPage() {
       {/* Header */}
       <section className="bg-blue-600 text-white py-14 px-6">
         <div className="max-w-5xl mx-auto">
-          <Link href="/courses" className="text-blue-100 text-sm hover:underline">
-            ← All courses
+          <Link href="/my-courses" className="text-blue-100 text-sm hover:underline">
+            ← My courses
           </Link>
           <h1 className="text-4xl font-bold mt-4">{course.title}</h1>
           <p className="mt-3 text-blue-100">

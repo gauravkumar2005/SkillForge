@@ -157,7 +157,7 @@ export default function MyCoursesPage() {
 
 <div className="flex flex-wrap gap-3">
   <Link
-    href={`/courses/${course.courseId}`}
+    href={`/my-courses/${course.courseId}`}
     className="flex-1 text-center bg-blue-600 text-white px-5 py-2 rounded-lg font-medium hover:bg-blue-700 transition"
   >
     Open Course
