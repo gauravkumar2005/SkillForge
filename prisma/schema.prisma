@@ -23,6 +23,7 @@ model Course {
   instructor  String
   lessons     Int
   enrollments Enrollment[]
+  lessonList  Lesson[]
 }
 
 model Enrollment {
@@ -35,4 +36,16 @@ model Enrollment {
   course           Course   @relation(fields: [courseId], references: [id], onDelete: Cascade)
 
   @@unique([userId, courseId])
+}
+
+
+model Lesson {
+  id       String @id @default(cuid())
+  courseId String
+  position Int
+  title    String
+  videoUrl String @default("")
+  course   Course @relation(fields: [courseId], references: [id], onDelete: Cascade)
+
+  @@unique([courseId, position])
 }
