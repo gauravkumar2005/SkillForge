@@ -19,11 +19,24 @@ export async function GET(req, { params }) {
       });
     }
 
+        const lessonRows = await prisma.lesson.findMany({
+      where: { courseId },
+      orderBy: { position: "asc" },
+    });
+
+    // Video links are sent only to enrolled users
+    const lessonDetails = lessonRows.map((lesson) => ({
+      position: lesson.position,
+      title: lesson.title,
+      videoUrl: enrollment ? lesson.videoUrl : "",
+    }));
+
     return NextResponse.json({
       loggedIn: Boolean(userId),
       course,
       enrolled: Boolean(enrollment),
       completedLessons: enrollment?.completedLessons ?? 0,
+      lessonDetails,
     });
   } catch (err) {
     console.error("Course GET error:", err);
