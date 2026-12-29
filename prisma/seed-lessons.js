@@ -161,9 +161,9 @@ const lessonData = {
     { title: "Variables", videoUrl: "https://youtu.be/VIDEO_ID_5" },
   ],
   "React & Next.js Complete Guide": [
-    { title: "Getting Started", videoUrl: "https://youtu.be/g4Ffdh41vRQ?si=lfj4zyF8GTTC7NCb" },
-    { title: "Variables", videoUrl: "https://youtu.be/7wnove7K-ZQ?si=FSJbnKMEqhSsWQEi" },
-    { title: "Getting Started", videoUrl: "https://youtu.be/VIDEO_ID_4" },
+    { title: "Getting Started", videoUrl: "https://youtu.be/nhSZ4LhIii8?si=KWvz3Ot5wOO6Adgn" },
+    { title: "Variables", videoUrl: "https://youtu.be/S4VH8hddg8c?si=4Uo_swOYJujlhWhR" },
+    { title: "Getting Started", videoUrl: "https://youtu.be/zHoWgJD0jw4?si=x9hyFF49xHVdfpmf" },
     { title: "Variables", videoUrl: "https://youtu.be/VIDEO_ID_5" },
     { title: "Getting Started", videoUrl: "https://youtu.be/VIDEO_ID_4" },
     { title: "Variables", videoUrl: "https://youtu.be/VIDEO_ID_5" },
