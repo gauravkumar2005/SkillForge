@@ -117,7 +117,7 @@ const lessonData = {
     { title: "Variables", videoUrl: "https://youtu.be/VIDEO_ID_5" },
   ],
   "Data Science & Machine Learning": [
-    { title: "Getting Started", videoUrl: "https://youtu.be/g4Ffdh41vRQ?si=lfj4zyF8GTTC7NCb" },
+    { title: "Getting Started", videoUrl: "https://youtu.be/sWhqqiJuypA?si=qyXMRG1bjDZMktm2" },
     { title: "Variables", videoUrl: "https://youtu.be/7wnove7K-ZQ?si=FSJbnKMEqhSsWQEi" },
     { title: "Getting Started", videoUrl: "https://youtu.be/VIDEO_ID_4" },
     { title: "Variables", videoUrl: "https://youtu.be/VIDEO_ID_5" },
