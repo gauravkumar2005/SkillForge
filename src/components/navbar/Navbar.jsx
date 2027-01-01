@@ -14,6 +14,7 @@ export default function Navbar() {
           <a href="#about" className="text-xl hover:text-gray-600">About</a>
           <a href="#services" className="text-xl hover:text-gray-600">Services</a>
           <Link href="/all-courses" className="text-xl underline decoration-blue-600 hover:text-blue-600">All Courses</Link>
+          <a href="#features" className="text-xl hover:text-gray-600">Features</a>
           <a href="#contact" className="text-xl hover:text-gray-600">Contact</a>
           <Link href="/profile" className="text-xl hover:text-gray-600">Profile</Link>
         </div>
