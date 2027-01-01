@@ -1,7 +1,8 @@
 export default function ContactPage() {
   return (
     <main className="min-h-screen bg-gray-200 text-black py-16 px-6">
-      <div className="max-w-6xl mx-auto">
+    <section id="contact">
+        <div className="max-w-6xl mx-auto">
 
         {/* Heading */}
         <div className="text-center mb-12">
@@ -58,7 +59,9 @@ export default function ContactPage() {
             <form className="space-y-4">
               <input
                 type="text"
+                name="name"
                 placeholder="Your Name"
+                required
                 className="
                    w-full border border-gray-300 p-3 rounded-lg
                    outline-none
@@ -126,6 +129,7 @@ export default function ContactPage() {
 
         </div>
       </div>
+    </section>
     </main>
   );
 }

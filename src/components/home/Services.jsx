@@ -1,5 +1,3 @@
-import Link from "next/link";
-
 const services = [
   {
     icon: "🎓",
@@ -62,8 +60,10 @@ export default function ServicesPage() {
   return (
     <main className="min-h-screen bg-gray-50">
       {/* Header */}
-      <section className="text-black text-center py-12 px-6">
-        <div className="max-w-7xl text-center item-center mx-auto">
+      <section 
+          id="services"
+          className="text-black text-center py-12 px-6">
+        <div className="max-w-7xl text-center mx-auto">
           <h1 className="text-4xl text-center font-bold">Our Services</h1>
           <p className="mt-3 mx-auto text-center max-w-2xl">
               Everything you need to learn a new skill, build real projects and
